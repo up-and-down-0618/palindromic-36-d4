@@ -1,4 +1,5 @@
 # Universal 36-Term Palindromic Identity for $D_4$ (`Palindromic-36`)
+[![DOI](https://zenodo.org/badge/github/1493632051.svg)](https://doi.org/10.5281/zenodo.25123018)
 
 A self-contained **Lean 4.35.0 / Mathlib** formalization (26 public theorems, zero `sorry`, zero external CAS plugins, standard axioms `propext`, `Classical.choice`, `Quot.sound` only) and **zero-floating-point Python 3 standard-library** verification suite for an explicit division-free second-order border decomposition of the order-4 equality tensor $D_4$ at inner rank budget $(3, 3)$ over every commutative ring.
 
