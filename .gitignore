@@ -1,0 +1,23 @@
+# Lean 4 / Lake build artifacts and caches
+.lake/
+lean/.lake/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.ir
+*.ir.sig
+*.setup.json
+*.trace
+*.hash
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs and OS metadata
+*.log
+.DS_Store
+Thumbs.db

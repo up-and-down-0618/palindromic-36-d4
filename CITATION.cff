@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Universal 36-Term Palindromic Identity for D_4 (Palindromic-36)"
+message: "If you use this formalization or verification code in academic work, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "EmberBeforeDawn"
+repository-code: "https://github.com/up-and-down-0618/palindromic-36-d4"
+abstract: >-
+  A self-contained Lean 4 / Mathlib formalization and zero-floating-point Python
+  verification suite for the Universal 36-Term Palindromic Identity (Palindromic-36),
+  an explicit division-free second-order border decomposition of the order-4
+  equality tensor D_4 with inner rank budget (3, 3) over every commutative ring.
+keywords:
+  - tensor border rank
+  - tensor swap
+  - partial transposition
+  - Lean 4
+  - Mathlib
+  - formal verification
+references:
+  - type: article
+    authors:
+      - family-names: Bulgaru
+        given-names: Cristian
+    title: "Rank Costs of the Tensor Swap and Its Secant Loci"
+    year: 2026
+    month: 12
+    url: "https://hexagonmath.org/2612.00814v1"
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.24976757"
+        description: "Companion verification archive"

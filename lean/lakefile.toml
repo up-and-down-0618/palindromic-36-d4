@@ -1,0 +1,11 @@
+name = "palindromic36"
+version = "1.0.0"
+defaultTargets = ["Palindromic36"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Palindromic36"
